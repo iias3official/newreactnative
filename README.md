@@ -41,26 +41,43 @@ This app follows a comprehensive design system with:
 - Bottom tabs with custom styling (rounded, elevated)
 - Active tab indicator with accent color
 
-## Getting Started
+## 🚀 Quick Start - View on Your Mobile Device
 
-### Installation
+### 1. Install Dependencies
 
 ```bash
 npm install
 ```
 
-### Running the App
+### 2. Start Expo Development Server
 
 ```bash
-# Start Expo
-npm start
+npx expo start
+```
 
-# Run on iOS
+### 3. View on Your Phone with Expo Go
+
+**Install Expo Go App:**
+- 📱 **iOS**: [Download from App Store](https://apps.apple.com/app/expo-go/id982107779)
+- 🤖 **Android**: [Download from Play Store](https://play.google.com/store/apps/details?id=host.exp.exponent)
+
+**Connect to Your App:**
+1. Make sure your phone and computer are on the same WiFi network
+2. Open Expo Go app on your phone
+3. Scan the QR code displayed in your terminal
+4. The app will load on your device!
+
+**Alternative - Run on Emulator/Simulator:**
+
+```bash
+# iOS Simulator (Mac only)
 npm run ios
 
-# Run on Android
+# Android Emulator
 npm run android
 ```
+
+📖 **Need detailed setup help?** See [SETUP.md](./SETUP.md) for complete instructions and troubleshooting.
 
 ## Project Structure
 
