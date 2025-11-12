@@ -6,17 +6,17 @@ import { Header, Card, Avatar } from '../components';
 import { colors, spacing, textStyles, radius } from '../theme';
 
 const menuItems = [
-  { id: '1', icon: 'user', title: 'Edit Profile', subtitle: 'Update your personal information' },
-  { id: '2', icon: 'star', title: 'Birth Chart', subtitle: 'View your natal chart' },
-  { id: '3', icon: 'clock', title: 'Consultation History', subtitle: 'View past consultations' },
-  { id: '4', icon: 'heart', title: 'Favorites', subtitle: 'Saved astrologers' },
-  { id: '5', icon: 'credit-card', title: 'Payment Methods', subtitle: 'Manage your payments' },
-  { id: '6', icon: 'bell', title: 'Notifications', subtitle: 'Notification preferences' },
-  { id: '7', icon: 'help-circle', title: 'Help & Support', subtitle: 'Get help and support' },
-  { id: '8', icon: 'settings', title: 'Settings', subtitle: 'App settings' },
+  { id: '1', icon: 'user', title: 'Edit Profile', subtitle: 'Update your personal information', screen: null },
+  { id: '2', icon: 'star', title: 'Birth Chart', subtitle: 'View your natal chart', screen: 'BirthChart' },
+  { id: '3', icon: 'clock', title: 'Consultation History', subtitle: 'View past consultations', screen: null },
+  { id: '4', icon: 'heart', title: 'Favorites', subtitle: 'Saved astrologers', screen: null },
+  { id: '5', icon: 'credit-card', title: 'Wallet', subtitle: 'Manage your wallet and payments', screen: 'Wallet' },
+  { id: '6', icon: 'bell', title: 'Notifications', subtitle: 'Notification preferences', screen: 'Notifications' },
+  { id: '7', icon: 'help-circle', title: 'Help & Support', subtitle: 'Get help and support', screen: null },
+  { id: '8', icon: 'settings', title: 'Settings', subtitle: 'App settings', screen: 'Settings' },
 ];
 
-export default function ProfileScreen() {
+export default function ProfileScreen({ navigation }) {
   return (
     <View style={styles.container}>
       <Header title="Profile" hideLeft rightIcon="edit-2" onRightPress={() => {}} />
@@ -55,7 +55,11 @@ export default function ProfileScreen() {
 
         {/* Menu Items */}
         {menuItems.map((item) => (
-          <Card key={item.id} style={styles.menuCard} onPress={() => {}}>
+          <Card
+            key={item.id}
+            style={styles.menuCard}
+            onPress={() => item.screen && navigation.navigate(item.screen)}
+          >
             <View style={styles.menuItem}>
               <View style={styles.iconCircle}>
                 <Feather name={item.icon} size={20} color={colors.accent} />

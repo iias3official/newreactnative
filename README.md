@@ -14,19 +14,53 @@ This app follows a comprehensive design system with:
 - **Shadows**: Subtle elevation with iOS and Android support
 - **Animations**: 200-300ms duration with smooth easing
 
-## Features
+## ✨ Features
 
-### Screens Implemented
+### 🎯 Complete Astrology Platform
 
-1. **Onboarding** - 3-screen carousel with pagination
-2. **Login / Register** - Clean authentication flows
-3. **Home** - Daily horoscope, quick actions, featured astrologers
-4. **Astrologer List** - Search, filters, and browseable list
-5. **Astrologer Profile** - Detailed profile with reviews and booking
-6. **Profile** - User profile with menu items and settings
-7. **Horoscope** - Daily horoscope details
+**Authentication & Onboarding**
+- 3-screen onboarding carousel with smooth animations
+- Login & Registration with form validation
+- Password recovery flow
 
-### Reusable Components
+**Core Astrology Features**
+- 📊 **Birth Chart** - Interactive natal chart with planetary positions and houses
+- ⭐ **Zodiac Signs** - Complete zodiac encyclopedia with traits and characteristics
+- 💕 **Compatibility Checker** - Love match calculator with detailed analysis
+- 🎴 **Tarot Reading** - Single card, 3-card, and Celtic Cross spreads
+- 🌙 **Detailed Horoscope** - Daily, Weekly, and Monthly readings for all categories
+
+**Astrologer Consultation**
+- Search and filter certified astrologers
+- View detailed profiles with reviews and ratings
+- Book consultations (Voice, Video, or Chat)
+- Real-time chat interface with astrologers
+- Consultation history
+
+**User Dashboard**
+- Home screen with daily horoscope and quick actions
+- Personal profile management
+- Birth information storage
+- Wallet & payment management
+- Transaction history
+- Notifications center
+- Comprehensive settings
+
+### 📱 Screens (20+ Total)
+
+**Authentication**
+- Onboarding, Login, Register
+
+**Astrology Tools**
+- Birth Chart, Zodiac Signs, Compatibility, Tarot Reading, Detailed Horoscope (Daily/Weekly/Monthly)
+
+**Consultation**
+- Astrologer List, Astrologer Profile, Booking, Chat
+
+**User Management**
+- Home, Profile, Wallet, Notifications, Settings
+
+### 🎨 Reusable Components
 
 - `PrimaryButton` - Accent-colored button with press animations
 - `SecondaryButton` - Outlined button variant
@@ -34,6 +68,9 @@ This app follows a comprehensive design system with:
 - `Card` - Container with shadow and optional press interaction
 - `Header` - Navigation header with icons
 - `Avatar` - Circular avatar with fallback to initials
+- `Badge` - Status badges with multiple variants
+- `ProgressBar` - Animated progress indicator
+- `ZodiacIcon` - Zodiac symbol icons with customizable colors
 
 ### Navigation
 

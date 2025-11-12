@@ -58,7 +58,10 @@ const dailyTips = [
 
 export default function HomeScreen({ navigation }) {
   const renderQuickAction = ({ item }) => (
-    <TouchableOpacity style={styles.quickActionCard}>
+    <TouchableOpacity
+      style={styles.quickActionCard}
+      onPress={() => navigation.navigate(item.screen)}
+    >
       <Feather name={item.icon} size={32} color={colors.accent} />
       <Text style={styles.quickActionText}>{item.name}</Text>
     </TouchableOpacity>
@@ -102,8 +105,10 @@ export default function HomeScreen({ navigation }) {
     <View style={styles.container}>
       <Header
         title="AstroWisdom"
-        onLeftPress={() => {}}
-        onRightPress={() => {}}
+        onLeftPress={() => navigation.navigate('Notifications')}
+        leftIcon="bell"
+        onRightPress={() => navigation.navigate('Wallet')}
+        rightIcon="credit-card"
       />
 
       <ScrollView
@@ -131,10 +136,11 @@ export default function HomeScreen({ navigation }) {
           <Text style={styles.sectionTitle}>Quick Actions</Text>
           <FlatList
             data={[
-              { id: '1', name: 'Birth Chart', icon: 'target' },
-              { id: '2', name: 'Tarot', icon: 'book-open' },
-              { id: '3', name: 'Compatibility', icon: 'heart' },
-              { id: '4', name: 'Reports', icon: 'file-text' },
+              { id: '1', name: 'Birth Chart', icon: 'target', screen: 'BirthChart' },
+              { id: '2', name: 'Tarot', icon: 'book-open', screen: 'Tarot' },
+              { id: '3', name: 'Compatibility', icon: 'heart', screen: 'Compatibility' },
+              { id: '4', name: 'Zodiac Signs', icon: 'star', screen: 'ZodiacSigns' },
+              { id: '5', name: 'Horoscope', icon: 'sun', screen: 'DetailedHoroscope' },
             ]}
             renderItem={renderQuickAction}
             keyExtractor={(item) => item.id}

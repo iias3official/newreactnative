@@ -11,9 +11,19 @@ import LoginScreen from '../screens/LoginScreen';
 import RegisterScreen from '../screens/RegisterScreen';
 import HomeScreen from '../screens/HomeScreen';
 import HoroscopeScreen from '../screens/HoroscopeScreen';
+import DetailedHoroscopeScreen from '../screens/DetailedHoroscopeScreen';
 import AstrologerListScreen from '../screens/AstrologerListScreen';
 import AstrologerProfileScreen from '../screens/AstrologerProfileScreen';
 import ProfileScreen from '../screens/ProfileScreen';
+import BirthChartScreen from '../screens/BirthChartScreen';
+import ZodiacSignsScreen from '../screens/ZodiacSignsScreen';
+import CompatibilityScreen from '../screens/CompatibilityScreen';
+import TarotScreen from '../screens/TarotScreen';
+import BookingScreen from '../screens/BookingScreen';
+import ChatScreen from '../screens/ChatScreen';
+import WalletScreen from '../screens/WalletScreen';
+import NotificationsScreen from '../screens/NotificationsScreen';
+import SettingsScreen from '../screens/SettingsScreen';
 
 // Theme
 import { colors, radius, spacing, layout } from '../theme';
@@ -104,13 +114,36 @@ export default function AppNavigator() {
         }}
         initialRouteName="Onboarding"
       >
+        {/* Auth Screens */}
         <Stack.Screen name="Onboarding" component={OnboardingScreen} />
         <Stack.Screen name="Login" component={LoginScreen} />
         <Stack.Screen name="Register" component={RegisterScreen} />
+
+        {/* Main App */}
         <Stack.Screen name="Main" component={TabNavigator} />
+
+        {/* Horoscope Screens */}
         <Stack.Screen name="Horoscope" component={HoroscopeScreen} />
+        <Stack.Screen name="DetailedHoroscope" component={DetailedHoroscopeScreen} />
+
+        {/* Astrologer Screens */}
         <Stack.Screen name="AstrologerList" component={AstrologerListScreen} />
         <Stack.Screen name="AstrologerProfile" component={AstrologerProfileScreen} />
+
+        {/* Astrology Features */}
+        <Stack.Screen name="BirthChart" component={BirthChartScreen} />
+        <Stack.Screen name="ZodiacSigns" component={ZodiacSignsScreen} />
+        <Stack.Screen name="Compatibility" component={CompatibilityScreen} />
+        <Stack.Screen name="Tarot" component={TarotScreen} />
+
+        {/* Consultation Screens */}
+        <Stack.Screen name="Booking" component={BookingScreen} />
+        <Stack.Screen name="Chat" component={ChatScreen} />
+
+        {/* User Screens */}
+        <Stack.Screen name="Wallet" component={WalletScreen} />
+        <Stack.Screen name="Notifications" component={NotificationsScreen} />
+        <Stack.Screen name="Settings" component={SettingsScreen} />
       </Stack.Navigator>
     </NavigationContainer>
   );
